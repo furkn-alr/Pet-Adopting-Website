@@ -1,2 +1,2 @@
 # Adopting-Website
-A Pet-Adopting website.
+A website for you to explore and find your next pet friend!
