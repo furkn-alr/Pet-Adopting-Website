@@ -1,0 +1,78 @@
+body{
+    background-color: #d5dd90;
+}
+header{
+    max-width: 800px;
+    background-color: #ef9770 ;
+    margin: 20px auto;
+    align-items: center;
+    height: 100px;
+    padding: 15px 10px;
+    border-radius: 20px;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+.main-page{
+    border: 2px solid #b67357;
+    display: inline-block;
+    padding: 8px 8px;
+    border-radius: 20px;
+}
+header img{
+    width: 60px;
+    vertical-align: top;
+}
+header .main-page a{
+    vertical-align: bottom;
+    display: block;
+    text-decoration: none;
+    color: white;
+    font-family: Bungee;
+    font-weight: 600;
+    margin-left:2px ;
+    background-color: #b67357;
+    border-radius: 8px;
+    padding: 1px 1px;
+}
+header input{
+    height: 60px;
+    width: 100%;
+    max-width: 300px;
+    padding:0px  15px;
+    background-color:#d68766;
+    border: 2px solid #b67357;
+    border-radius: 20px;
+    transition: 0.5s;
+    font-family: arial;
+    color: white;
+    font-weight: 600;
+    text-decoration: none;
+
+}
+header input::placeholder{
+    color:white;
+    font-family: Bungee;
+    font-weight:100;
+    font-size: 14px;
+}
+header input:focus{
+    border: 4px solid #b67357 ;
+    outline: none;
+}
+.sign-up-container{
+    border: 2px solid #b67357;
+    padding: 2px 18px 2px 18px;
+    border-radius: 20px;
+    align-items:center
+}
+.sign-up-container img{
+    
+}
+.sign-up-container a{
+    display: block;
+    font-family: Bungee;
+    text-decoration:underline;
+    color: white;
+    font-size: smaller;
+}
