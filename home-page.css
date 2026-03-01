@@ -1,0 +1,130 @@
+body{
+    background-color: #e7d388;
+}
+header{
+    max-width: 800px;
+    background-color: #dbb570;
+    margin: 20px auto;
+    align-items: center;
+    height: 100px;
+    padding: 15px 10px;
+    border-radius: 20px;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+.main-page{
+    border: 2px solid #b67357;
+    display: inline-block;
+    padding: 8px 8px;
+    border-radius: 20px;
+}
+header img{
+    width: 60px;
+    vertical-align: top;
+}
+header .main-page a{
+    vertical-align: bottom;
+    display: block;
+    text-decoration: none;
+    color: white;
+    font-family: Bungee;
+    font-weight: 600;
+    margin-left:2px ;
+    background-color: #ce986bc4;
+    border-radius: 8px;
+    padding: 1px 1px;
+}
+header input{
+    height: 60px;
+    width: 100%;
+    max-width: 300px;
+    padding:0px  15px;
+    background-color:#ce976b;
+    border: 2px solid #b67357;
+    border-radius: 20px;
+    transition: 0.5s;
+    font-family: arial;
+    color: white;
+    font-weight: 600;
+    text-decoration: none;
+
+}
+header input::placeholder{
+    color:white;
+    font-family: Bungee;
+    font-weight:100;
+    font-size: 14px;
+}
+header input:focus{
+    border: 4px solid #b67357 ;
+    outline: none;
+}
+.sign-up-container{
+    border: 2px solid #b67357;
+    padding: 2px 18px 5px 18px;
+    border-radius: 20px;
+    align-items:center
+
+}
+.sign-up-container img{
+    
+}
+.sign-up-container a{
+    display: block;
+    font-family: Bungee;
+    text-decoration:underline;
+    color: white;
+    font-size: smaller;
+}
+nav .menu{
+    background-color: #dbb570 ;
+    display:flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 12px 12px;
+    border-radius: 20px;
+    max-width: 800px;
+    margin: auto;
+    max-height: 40px;
+}
+nav .menu a{
+    color: white;
+    font-weight: lighter;
+    text-decoration: none;
+    font-family: bungee;
+    font-size: 12px;
+    text-align: center;
+    transition: 0.2s;
+    padding-left: 5px;
+}
+nav .menu a:hover{
+    text-decoration: underline;
+    font-size: 15px;
+}
+nav .menu a:not(:last-child) {
+    border-right: 1px solid white;
+    padding-right: 15px;
+}
+.cards{
+    height: 450px;
+    background-color:#f1dfc1 ;
+    width: 275px;
+    display: flex;
+    justify-content: center;
+    border-radius: 22px;
+    margin-top: 20px;
+    padding-top: 4px;
+    margin: 10px auto;
+
+    
+}
+.card img{
+    max-width: 380px;
+    max-width: 260px;
+    object-fit: cover;
+    border-radius: 20px;
+    border: 2px solid black;
+}
